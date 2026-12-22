@@ -196,6 +196,7 @@ export default function App() {
           <li><a href="#reel">Reel</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#games">Games</a></li>
+          <li><a href="#samples">Samples</a></li>
           <li><a href="#credits">Credits</a></li>
           <li><a href="#resume">Resume</a></li>
           <li><a href="#testimonials">Press</a></li>
@@ -254,10 +255,10 @@ export default function App() {
           </div>
           <div className="about-text">
             <p>
-              I am a writer and storyteller specializing in screenwriting and game writing / narrative design. A Sheridan College graduate of the Bachelor of Film and Television (BFTV) program, my work is rooted in a strong understanding of narrative structure, character development, and the collaborative nature of production. In addition to writing, I bring hands-on experience in directing and location sound, giving me a well-rounded perspective from script to screen.
+              I am a writer and storyteller specializing in screenwriting and game writing / narrative design. A Sheridan College graduate of the Honours Bachelor of Film and Television (BFTV) program, my work is rooted in a strong understanding of narrative structure, character development, and the collaborative nature of production. In addition to writing, I bring hands-on experience in directing and location sound, giving me a well-rounded perspective from script to screen.
             </p>
             <p>
-              Alongside my work in film, I write for games, with two shipped titles where I handled story and dialogue.
+              Alongside my work in film, I write for games—primarily working in Twine—with two shipped titles where I handled story and dialogue.
             </p>
             <p>
               I recently completed an internship with the CILECT Film Jury, where I gained professional experience analyzing and evaluating films within a collaborative, industry-focused environment.
@@ -281,6 +282,7 @@ export default function App() {
                 <span className="mini-skill">Transmedia</span>
                 <span className="mini-skill">Location Sound</span>
                 <span className="mini-skill">Final Draft / Fade In</span>
+                <span className="mini-skill">Twine</span>
                 <span className="mini-skill">Development Pitching</span>
               </div>
             </div>
@@ -435,6 +437,37 @@ export default function App() {
                 <span className="proj-status-tag">Released</span>
                 <a href="https://buriedinfish.itch.io/humanex" target="_blank" rel="noreferrer" className="project-watch-link">Play in Browser →</a>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="samples">
+        <div className="slugline"><span className="si">INT.</span> Writing Samples</div>
+        <div className="samples-grid fade-up">
+          <div className="sample-card">
+            <div className="sample-format">PDF</div>
+            <div className="sample-title">Thumb of Work</div>
+            <div className="sample-actions">
+              <a href="/samples/thumb-of-work.pdf" target="_blank" rel="noreferrer" className="project-watch-link">View PDF →</a>
+              <a href="/samples/thumb-of-work.pdf" download="Thumb of Work.pdf" className="sample-download-link">Download</a>
+            </div>
+          </div>
+
+          <div className="sample-card">
+            <div className="sample-format">DOCX</div>
+            <div className="sample-title">The Night Unfurls</div>
+            <div className="sample-actions">
+              <a href="/samples/the-night-unfurls.docx" download="The Night Unfurls.docx" className="project-watch-link">Download DOCX →</a>
+            </div>
+          </div>
+
+          <div className="sample-card">
+            <div className="sample-format">PDF</div>
+            <div className="sample-title">Bewitching (5th Draft)</div>
+            <div className="sample-actions">
+              <a href="/samples/bewitching-5th-draft.pdf" target="_blank" rel="noreferrer" className="project-watch-link">View PDF →</a>
+              <a href="/samples/bewitching-5th-draft.pdf" download="Bewitching (5th Draft).pdf" className="sample-download-link">Download</a>
             </div>
           </div>
         </div>
