@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react'
 export default function App() {
   const firstName = 'Brendan'
   const lastName = 'Smyth.'
-  const subtitleLine = 'Screenwriter & Story Editor. Multiple produced credits.'
+  const subtitleLine = 'Writer. Screenwriter & Narrative Designer.'
   const sceneHeadingText = 'Screenwriting Portfolio'
   function shuffleArray(arr) {
     const a = [...arr]
@@ -195,6 +195,7 @@ export default function App() {
           <li><a href="#about">About</a></li>
           <li><a href="#reel">Reel</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#games">Games</a></li>
           <li><a href="#credits">Credits</a></li>
           <li><a href="#resume">Resume</a></li>
           <li><a href="#testimonials">Press</a></li>
@@ -248,12 +249,15 @@ export default function App() {
         <div className="about-grid fade-up">
           <div>
             <div className="about-photo">
-              <img src="/brendan-about.png" alt="Brendan Smyth" />
+              <img src="/brendan-about.jpg" alt="Brendan Smyth" />
             </div>
           </div>
           <div className="about-text">
             <p>
-              I am a Sheridan College graduate of the Bachelor of Film and Television (BFTV) program, specializing in screenwriting and story editing. My work is rooted in a strong understanding of narrative structure, character development, and the collaborative nature of film production. In addition to writing, I bring hands-on experience in directing and location sound, giving me a well-rounded perspective from script to screen.
+              I am a writer and storyteller specializing in screenwriting and game writing / narrative design. A Sheridan College graduate of the Bachelor of Film and Television (BFTV) program, my work is rooted in a strong understanding of narrative structure, character development, and the collaborative nature of production. In addition to writing, I bring hands-on experience in directing and location sound, giving me a well-rounded perspective from script to screen.
+            </p>
+            <p>
+              Alongside my work in film, I write for games, with two shipped titles where I handled story and dialogue.
             </p>
             <p>
               I recently completed an internship with the CILECT Film Jury, where I gained professional experience analyzing and evaluating films within a collaborative, industry-focused environment.
@@ -265,6 +269,9 @@ export default function App() {
               <h3>Skills</h3>
               <div className="mini-skills-tags">
                 <span className="mini-skill">Screenwriting</span>
+                <span className="mini-skill">Game Writing</span>
+                <span className="mini-skill">Narrative Design</span>
+                <span className="mini-skill">Dialogue</span>
                 <span className="mini-skill">Feature Development</span>
                 <span className="mini-skill">Short Form Narrative</span>
                 <span className="mini-skill">Story Development</span>
@@ -390,6 +397,43 @@ export default function App() {
               <div className="project-footer">
                 <span className="proj-status-tag">Produced</span>
                 <a href="https://www.youtube.com/watch?v=OPDCIFtzln4" target="_blank" rel="noreferrer" className="project-watch-link">Watch on YouTube →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="games">
+        <div className="slugline"><span className="si">INT.</span> Game Writing</div>
+        <div className="projects-grid projects-grid--two fade-up">
+          <div className="project-card">
+            <div className="project-img">
+              <img src="https://img.itch.zone/aW1nLzM0Mzk5MzE4LnBuZw==/original/6rdCNH.png" alt="Hollow Hare — game cover" loading="lazy" />
+              <span className="project-year-badge">2026</span>
+            </div>
+            <div className="project-body">
+              <div className="project-role-tag">Writer · Story &amp; Dialogue</div>
+              <div className="project-title">Hollow Hare</div>
+              <p className="project-desc">Bunny just wanted to sell her harvest. Now something is coming to collect her soul. Trapped aboard an increasingly twisted midnight train, Bunny must use a cursed Game Boy to outsmart her pursuer and destroy the cartridge before it&apos;s too late.</p>
+              <div className="project-footer">
+                <span className="proj-status-tag">Released</span>
+                <a href="https://boo64.itch.io/hollow-hare" target="_blank" rel="noreferrer" className="project-watch-link">Download on itch.io →</a>
+              </div>
+            </div>
+          </div>
+
+          <div className="project-card">
+            <div className="project-img">
+              <img src="https://img.itch.zone/aW1nLzMzNzA1ODYwLnBuZw==/original/%2FYEoek.png" alt="HUMANEX — game cover" loading="lazy" />
+              <span className="project-year-badge">2026</span>
+            </div>
+            <div className="project-body">
+              <div className="project-role-tag">Writer · Dialogue</div>
+              <div className="project-title">HUMANEX</div>
+              <p className="project-desc">You&apos;ve been selected to take part in a psychological study, but no one expected it would go like this. A horror RPG made for the RPG Maker Horror Game Jam: Death Game.</p>
+              <div className="project-footer">
+                <span className="proj-status-tag">Released</span>
+                <a href="https://buriedinfish.itch.io/humanex" target="_blank" rel="noreferrer" className="project-watch-link">Play in Browser →</a>
               </div>
             </div>
           </div>

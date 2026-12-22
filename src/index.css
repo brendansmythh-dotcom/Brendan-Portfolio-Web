@@ -326,10 +326,10 @@
   }
 
   /* ABOUT */
-  .about-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 5rem; align-items: start; }
+  .about-grid { display: grid; grid-template-columns: minmax(0, 300px) 1fr; gap: 4.5rem; align-items: start; }
 
   .about-photo {
-    width: 100%; aspect-ratio: 3/4;
+    width: 100%; aspect-ratio: 4/5;
     background: var(--paper-dark); border: 1px solid var(--border-med);
     display: flex; align-items: center; justify-content: center; position: relative;
     overflow: hidden;
@@ -406,6 +406,8 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
   }
+
+  .projects-grid--two { grid-template-columns: repeat(2, 1fr); }
 
   .project-card {
     display: flex;
@@ -639,6 +641,7 @@
     #hero { padding: 7rem 2rem 4rem; }
     section { padding: 4rem 2rem; }
     .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .about-photo { max-width: 280px; }
     .projects-grid { grid-template-columns: 1fr; }
     .skills-layout { grid-template-columns: 1fr; gap: 2.5rem; }
     .testimonials-grid { grid-template-columns: 1fr; }
