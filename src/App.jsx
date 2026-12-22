@@ -264,7 +264,7 @@ export default function App() {
               I recently completed an internship with the CILECT Film Jury, where I gained professional experience analyzing and evaluating films within a collaborative, industry-focused environment.
             </p>
             <p>
-              As a screenwriter, I primarily work in Final Draft and consistently maintain an active slate of projects. I am currently seeking opportunities as a screenwriter in the Greater Toronto Area.
+              As a screenwriter, I primarily work in Final Draft and consistently maintain an active slate of projects.
             </p>
             <div className="mini-skills" aria-label="Skills">
               <h3>Skills</h3>
@@ -446,8 +446,9 @@ export default function App() {
         <div className="slugline"><span className="si">INT.</span> Writing Samples</div>
         <div className="samples-grid fade-up">
           <div className="sample-card">
-            <div className="sample-format">PDF</div>
+            <div className="sample-format">Screenplay</div>
             <div className="sample-title">Thumb of Work</div>
+            <p className="sample-desc">Pushed to the brink by sleepless nights and a soul-crushing job denying medical insurance claims, an exhausted office worker finds himself in his bathrobe at 6:13 a.m. pointing a loaded pistol at his boss.</p>
             <div className="sample-actions">
               <a href="/samples/thumb-of-work.pdf" target="_blank" rel="noreferrer" className="project-watch-link">View PDF →</a>
               <a href="/samples/thumb-of-work.pdf" download="Thumb of Work.pdf" className="sample-download-link">Download</a>
@@ -455,19 +456,21 @@ export default function App() {
           </div>
 
           <div className="sample-card">
-            <div className="sample-format">DOCX</div>
+            <div className="sample-format">Short Story</div>
             <div className="sample-title">The Night Unfurls</div>
+            <p className="sample-desc">Infected with the cursed blood of a grotesque, god-touched beast revered by the church, a citizen of the plague-ridden city of Belobog is forced to sign a dark contract as a hunter of the night.</p>
             <div className="sample-actions">
               <a href="/samples/the-night-unfurls.docx" download="The Night Unfurls.docx" className="project-watch-link">Download DOCX →</a>
             </div>
           </div>
 
           <div className="sample-card">
-            <div className="sample-format">PDF</div>
-            <div className="sample-title">Bewitching (5th Draft)</div>
+            <div className="sample-format">Screenplay</div>
+            <div className="sample-title">Mongrel Bewitching</div>
+            <p className="sample-desc">Original script. During the Salem Witch Trial, a grieving husband converses with the man who proclaimed his wife a witch, only to learn that the hunt is not over.</p>
             <div className="sample-actions">
               <a href="/samples/bewitching-5th-draft.pdf" target="_blank" rel="noreferrer" className="project-watch-link">View PDF →</a>
-              <a href="/samples/bewitching-5th-draft.pdf" download="Bewitching (5th Draft).pdf" className="sample-download-link">Download</a>
+              <a href="/samples/bewitching-5th-draft.pdf" download="Mongrel Bewitching (5th Draft).pdf" className="sample-download-link">Download</a>
             </div>
           </div>
         </div>
