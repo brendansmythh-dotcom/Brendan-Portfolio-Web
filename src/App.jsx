@@ -427,14 +427,20 @@ export default function App() {
           <div className="project-card">
             <div className="project-img">
               <img src="https://img.itch.zone/aW1nLzMzNzA1ODYwLnBuZw==/original/%2FYEoek.png" alt="HUMANEX — game cover" loading="lazy" />
+              <span className="project-award-badge" title="1st Place — RPG Maker Horror Game Jam #17: Death Game">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M18 2H6v2H2v3a5 5 0 0 0 4.39 4.94A5.01 5.01 0 0 0 11 15.9V18H8v2h8v-2h-3v-2.1a5.01 5.01 0 0 0 4.61-3.96A5 5 0 0 0 22 7V4h-4V2Zm-2 2v3.1A3.01 3.01 0 0 1 13.1 10h-2.2A3.01 3.01 0 0 1 8 7.1V4h8ZM4 6h2v1.1c0 .34.03.67.08 1H6a2 2 0 0 1-2-2V6Zm14 2.1V6h2v.1a2 2 0 0 1-2 2h-.08c.05-.33.08-.66.08-1Z" />
+                </svg>
+                1st Place
+              </span>
               <span className="project-year-badge">2026</span>
             </div>
             <div className="project-body">
               <div className="project-role-tag">Writer · Dialogue</div>
               <div className="project-title">HUMANEX</div>
-              <p className="project-desc">You&apos;ve been selected to take part in a psychological study, but no one expected it would go like this. A horror RPG made for the RPG Maker Horror Game Jam: Death Game.</p>
+              <p className="project-desc">You&apos;ve been selected to take part in a psychological study, but no one expected it would go like this. A horror RPG made for the RPG Maker Horror Game Jam: Death Game. Ranked 1st place overall.</p>
               <div className="project-footer">
-                <span className="proj-status-tag">Released</span>
+                <span className="proj-status-tag proj-status-tag--award">1st Place · Game Jam</span>
                 <a href="https://buriedinfish.itch.io/humanex" target="_blank" rel="noreferrer" className="project-watch-link">Play in Browser →</a>
               </div>
             </div>

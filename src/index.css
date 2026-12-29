@@ -531,6 +531,27 @@
     padding: 0.15rem 0.45rem;
   }
 
+  .project-award-badge {
+    position: absolute;
+    top: 0.65rem; left: 0.7rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.28rem;
+    font-size: 0.58rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #facc15;
+    background: rgba(0,0,0,0.62);
+    border: 1px solid rgba(234, 179, 8, 0.55);
+    padding: 0.22rem 0.5rem 0.22rem 0.38rem;
+  }
+  .project-award-badge svg {
+    width: 0.78rem;
+    height: 0.78rem;
+    fill: currentColor;
+    flex-shrink: 0;
+  }
+
   .project-body {
     padding: 1.25rem 1.4rem 1.4rem;
     display: flex;
@@ -586,7 +607,8 @@
     color: var(--red);
   }
 
-  .proj-status-tag--wip {
+  .proj-status-tag--wip,
+  .proj-status-tag--award {
     background: rgba(234, 179, 8, 0.12);
     border: 1px solid rgba(234, 179, 8, 0.5);
     color: #facc15;
