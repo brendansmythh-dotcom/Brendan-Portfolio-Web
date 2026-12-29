@@ -540,9 +540,9 @@
     font-size: 0.58rem;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: #facc15;
-    background: rgba(0,0,0,0.62);
-    border: 1px solid rgba(234, 179, 8, 0.55);
+    color: #4ade80;
+    background: rgba(0,0,0,0.72);
+    border: 1px solid rgba(74, 222, 128, 0.75);
     padding: 0.22rem 0.5rem 0.22rem 0.38rem;
   }
   .project-award-badge svg {
@@ -607,8 +607,7 @@
     color: var(--red);
   }
 
-  .proj-status-tag--wip,
-  .proj-status-tag--award {
+  .proj-status-tag--wip {
     background: rgba(234, 179, 8, 0.12);
     border: 1px solid rgba(234, 179, 8, 0.5);
     color: #facc15;
